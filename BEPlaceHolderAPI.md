@@ -5,5 +5,11 @@
 ### 基于服务器的PAPI
 * %Sat_Season% 当前季节
 * %Sat_Date% 当前日期
-* %Sat_Date_Year% 当前日期-年份
-* %Sat_Date_Year% 当前日期-年份
+* %Sat_Date_Year% 当前日期-年
+* %Sat_Date_Month% 当前日期-月
+* %Sat_Date_Day% 当前日期-日
+* %Sat_Time% 当前时间
+
+### 基于玩家的PAPI
+* %Sat_Air_Temperatrue_C% 当前气温（两位小数，摄氏度）
+* %Sat_Air_Temperatrue_C% 当前气温（两位小数，摄氏度）
